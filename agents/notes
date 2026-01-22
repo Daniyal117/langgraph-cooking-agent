@@ -1,0 +1,6 @@
+what are states : 
+python dictioinary that stores the data throuhg the graph during the one run 
+nodes:
+that takes the input of the one state and gives the new state 
+edges:
+that tells the langgroah which state we had to move next.
